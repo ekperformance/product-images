@@ -2,20 +2,34 @@
 
 Фото товарів для карток SalesDrive і фідів маркетплейсів (Prom, Rozetka, Епіцентр).
 
-## Папки
+## Структура
 
-bmw, audi, volkswagen, mercedes-benz, toyota, other
+Папки повторюють дерево категорій SalesDrive:
+
+бренд / категорія / артикул товару
+
+Наприклад: `bmw/kerma-f-seriia/sw-bm-f-rn-lt-sh-cr-00-m3/`
+
+У кожній папці товару лежить README з повною назвою товару і артикулом, щоб було видно, що це за товар. Повний список усіх папок з назвами товарів: [SPYSOK.md](SPYSOK.md).
+
+Товари без бренду (навушники, годинники, LPG костюми, окуляри, ополіскувачі) лежать у папці `other`. Старі фото лежать у `arkhiv`.
 
 ## Назви файлів
 
-SKU товару + номер фото, малими латинськими літерами, без пробілів: md-adp-vw-pq_1.jpg, md-adp-vw-pq_2.jpg
+Артикул товару + номер фото, малими латинськими літерами, без пробілів. Перше фото головне.
+
+Приклад для папки `volkswagen/komplektuiuchi-kerma/md-adp-vw-pq/`: md-adp-vw-pq_1.jpg, md-adp-vw-pq_2.jpg
 
 Формат jpg або webp, до 2000 px по довшій стороні, до 1 МБ.
 
 ## Посилання для SalesDrive
 
-https://cdn.jsdelivr.net/gh/ekperformance/product-images@main/ПАПКА/ФАЙЛ
+https://cdn.jsdelivr.net/gh/ekperformance/product-images@main/БРЕНД/КАТЕГОРІЯ/АРТИКУЛ/ФАЙЛ
 
-Приклад: https://cdn.jsdelivr.net/gh/ekperformance/product-images@main/volkswagen/md-adp-vw-pq_1.jpg
+Приклад: https://cdn.jsdelivr.net/gh/ekperformance/product-images@main/volkswagen/komplektuiuchi-kerma/md-adp-vw-pq/md-adp-vw-pq_1.jpg
 
 Після заміни файлу з тією ж назвою jsDelivr може ще якийсь час показувати старе фото, тому нове фото краще завантажувати з новою назвою.
+
+## Нові товари
+
+Коли в SalesDrive з'являється новий товар, для нього створюється нова папка в тій самій категорії з назвою, як артикул малими літерами.
